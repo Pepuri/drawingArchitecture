@@ -1,0 +1,25 @@
+{
+  "name": "data-pipeline",
+  "title": "Analytics pipeline",
+  "subtitle": "Streaming and batch ingestion",
+  "zones": ["Sources","Ingestion","Processing","Consumers"],
+  "nodes": [
+    {"id":"events","label":"Application events","kind":"service","zone":0},
+    {"id":"queue","label":"Event queue","kind":"queue","zone":1},
+    {"id":"worker","label":"Stream processor","kind":"compute","zone":2},
+    {"id":"metrics","label":"Live dashboard","kind":"client","zone":3},
+    {"id":"files","label":"Partner files","kind":"file","zone":0,"row":1},
+    {"id":"landing","label":"Landing zone","kind":"storage","zone":1,"row":1},
+    {"id":"etl","label":"Batch worker","kind":"compute","zone":2,"row":1},
+    {"id":"warehouse","label":"Data warehouse","kind":"database","zone":3,"row":1}
+  ],
+  "links": [
+    {"from":"events","to":"queue","label":"Publish"},
+    {"from":"queue","to":"worker","label":"Consume"},
+    {"from":"worker","to":"metrics","label":"Metrics"},
+    {"from":"files","to":"landing","label":"Daily upload","style":"secondary"},
+    {"from":"landing","to":"etl","label":"Read files","style":"secondary"},
+    {"from":"etl","to":"warehouse","label":"Load tables","style":"secondary"},
+    {"from":"worker","to":"warehouse","label":"Planned archive","style":"planned"}
+  ]
+}

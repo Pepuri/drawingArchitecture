@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pepuri Architecture"
+  short_description: "Draw architecture and data flows in SVG or Visio"
+  default_prompt: "Use $pepuri-architecture to diagram the supplied system, label its boundaries and flows, and check the result at presentation size."

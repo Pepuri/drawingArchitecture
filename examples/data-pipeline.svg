@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1690" height="697" viewBox="0 0 1690 697" font-family="Segoe UI, Arial, sans-serif">
+<title>Analytics pipeline</title>
+<rect x="0" y="0" width="1690" height="697" fill="#FFFFFF"/>
+<text x="33.0" y="59.3322" text-anchor="start" font-size="33.33" font-weight="700" fill="#152442">Analytics pipeline</text>
+<text x="1657.0" y="56.0274" text-anchor="end" font-size="23.61" font-weight="400" fill="#465675">Streaming and batch ingestion</text>
+<rect x="30" y="98" width="400" height="574" fill="#F1F5FA"/>
+<rect x="30" y="98" width="400" height="7" fill="#7186A4"/>
+<text x="230.0" y="156.9726" text-anchor="middle" font-size="26.39" font-weight="700" fill="#152442">Sources</text>
+<rect x="440" y="98" width="400" height="574" fill="#F3F1FF"/>
+<rect x="440" y="98" width="400" height="7" fill="#8260DA"/>
+<text x="640.0" y="156.9726" text-anchor="middle" font-size="26.39" font-weight="700" fill="#152442">Ingestion</text>
+<rect x="850" y="98" width="400" height="574" fill="#F1F8FF"/>
+<rect x="850" y="98" width="400" height="7" fill="#2181EE"/>
+<text x="1050.0" y="156.9726" text-anchor="middle" font-size="26.39" font-weight="700" fill="#152442">Processing</text>
+<rect x="1260" y="98" width="400" height="574" fill="#ECF8F6"/>
+<rect x="1260" y="98" width="400" height="7" fill="#159A8F"/>
+<text x="1460.0" y="156.9726" text-anchor="middle" font-size="26.39" font-weight="700" fill="#152442">Consumers</text>
+<path transform="translate(186 226) scale(1.1)" fill="none" stroke="#374151" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M7 11H73V69H7Z M7 26H73 M17 18H19 M31 38L21 47L31 56 M49 38L59 47L49 56"/>
+<text x="230.0" y="370.5" text-anchor="middle" font-size="25.0" font-weight="700" fill="#152442">Application events</text>
+<path transform="translate(596 226) scale(1.1)" fill="none" stroke="#1E3A5F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M4 15H76 M4 65H76 M8 27H22V53H8Z M33 27H47V53H33Z M58 27H72V53H58Z"/>
+<text x="640.0" y="370.5" text-anchor="middle" font-size="25.0" font-weight="700" fill="#152442">Event queue</text>
+<path transform="translate(1006 226) scale(1.1)" fill="none" stroke="#374151" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M16 5H64V75H16Z M26 18H54 M26 29H54 M26 62H29"/>
+<text x="1050.0" y="370.5" text-anchor="middle" font-size="25.0" font-weight="700" fill="#152442">Stream processor</text>
+<path transform="translate(1416 226) scale(1.1)" fill="none" stroke="#64748B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M10 14H70V58H10Z M2 65H78"/>
+<text x="1460.0" y="370.5" text-anchor="middle" font-size="25.0" font-weight="700" fill="#152442">Live dashboard</text>
+<path transform="translate(186 501) scale(1.1)" fill="none" stroke="#64748B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M14 5H48L66 23V75H14Z M48 5V23H66 M26 38H54 M26 51H54"/>
+<text x="230.0" y="645.5" text-anchor="middle" font-size="25.0" font-weight="700" fill="#152442">Partner files</text>
+<path transform="translate(596 501) scale(1.1)" fill="none" stroke="#374151" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M6 25L17 9H63L74 25V68H6Z M6 25H74 M19 48H33 M56 48H59"/>
+<text x="640.0" y="645.5" text-anchor="middle" font-size="25.0" font-weight="700" fill="#152442">Landing zone</text>
+<path transform="translate(1006 501) scale(1.1)" fill="none" stroke="#374151" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M16 5H64V75H16Z M26 18H54 M26 29H54 M26 62H29"/>
+<text x="1050.0" y="645.5" text-anchor="middle" font-size="25.0" font-weight="700" fill="#152442">Batch worker</text>
+<path transform="translate(1416 501) scale(1.1)" fill="none" stroke="#374151" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M10 17C10 1 70 1 70 17S10 33 10 17V63C10 79 70 79 70 63V17 M10 40C10 56 70 56 70 40"/>
+<text x="1460.0" y="645.5" text-anchor="middle" font-size="25.0" font-weight="700" fill="#152442">Data warehouse</text>
+<path d="M291 270 L579 270" stroke="#075FC5" stroke-width="3"/>
+<path transform="translate(579 270) rotate(0.0)" d="M0 0L-15 -6V6Z" fill="#075FC5"/>
+<text x="435.0" y="249.0822" text-anchor="middle" font-size="20.83" font-weight="700" fill="#075FC5">Publish</text>
+<path d="M701 270 L989 270" stroke="#075FC5" stroke-width="3"/>
+<path transform="translate(989 270) rotate(0.0)" d="M0 0L-15 -6V6Z" fill="#075FC5"/>
+<text x="845.0" y="249.0822" text-anchor="middle" font-size="20.83" font-weight="700" fill="#075FC5">Consume</text>
+<path d="M1111 270 L1399 270" stroke="#075FC5" stroke-width="3"/>
+<path transform="translate(1399 270) rotate(0.0)" d="M0 0L-15 -6V6Z" fill="#075FC5"/>
+<text x="1255.0" y="249.0822" text-anchor="middle" font-size="20.83" font-weight="700" fill="#075FC5">Metrics</text>
+<path d="M291 545 L579 545" stroke="#006E65" stroke-width="3"/>
+<path transform="translate(579 545) rotate(0.0)" d="M0 0L-15 -6V6Z" fill="#006E65"/>
+<text x="435.0" y="524.0822000000001" text-anchor="middle" font-size="20.83" font-weight="700" fill="#006E65">Daily upload</text>
+<path d="M701 545 L989 545" stroke="#006E65" stroke-width="3"/>
+<path transform="translate(989 545) rotate(0.0)" d="M0 0L-15 -6V6Z" fill="#006E65"/>
+<text x="845.0" y="524.0822000000001" text-anchor="middle" font-size="20.83" font-weight="700" fill="#006E65">Read files</text>
+<path d="M1111 545 L1399 545" stroke="#006E65" stroke-width="3"/>
+<path transform="translate(1399 545) rotate(0.0)" d="M0 0L-15 -6V6Z" fill="#006E65"/>
+<text x="1255.0" y="524.0822000000001" text-anchor="middle" font-size="20.83" font-weight="700" fill="#006E65">Load tables</text>
+<path d="M1111 301 L1399 514" stroke="#8A399D" stroke-width="3" stroke-dasharray="12 8"/>
+<path transform="translate(1399 514) rotate(36.48601207024965)" d="M0 0L-15 -6V6Z" fill="#8A399D"/>
+<text x="1255.0" y="340.5822" text-anchor="middle" font-size="20.83" font-weight="700" fill="#8A399D">Planned archive</text>
+</svg>

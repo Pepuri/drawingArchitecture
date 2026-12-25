@@ -1,0 +1,20 @@
+{
+  "name": "web-service",
+  "title": "Web application",
+  "subtitle": "Request and response",
+  "zones": ["Client", "Edge", "Application", "Storage"],
+  "nodes": [
+    {"id":"browser","label":"Browser","kind":"client","zone":0},
+    {"id":"gateway","label":"API gateway","kind":"gateway","zone":1},
+    {"id":"api","label":"Orders API","kind":"service","zone":2},
+    {"id":"store","label":"Orders database","kind":"database","zone":3}
+  ],
+  "links": [
+    {"from":"browser","to":"gateway","label":"HTTPS"},
+    {"from":"gateway","to":"api","label":"GET /orders"},
+    {"from":"api","to":"store","label":"SELECT"},
+    {"from":"store","to":"api","label":"Rows","style":"secondary"},
+    {"from":"api","to":"gateway","label":"JSON","style":"secondary"},
+    {"from":"gateway","to":"browser","label":"200 OK","style":"secondary"}
+  ]
+}

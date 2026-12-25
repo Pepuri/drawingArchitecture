@@ -1,0 +1,18 @@
+{
+  "name":"hybrid-access",
+  "title":"Hybrid access",
+  "subtitle":"User traffic and identity",
+  "zones":["Workplace","Perimeter","Cloud"],
+  "nodes":[
+    {"id":"user","kind":"client","label":"Employee","zone":0},
+    {"id":"edge","kind":"firewall","label":"Firewall","zone":1},
+    {"id":"app","kind":"cloud","label":"Hosted application","zone":2},
+    {"id":"idp","kind":"service","label":"Identity provider","zone":2,"row":1}
+  ],
+  "links":[
+    {"from":"user","to":"edge","label":"HTTPS"},
+    {"from":"edge","to":"app","label":"TCP 443"},
+    {"from":"app","to":"idp","label":"Token","style":"secondary"},
+    {"from":"app","to":"user","label":"Sign-in redirect","style":"secondary"}
+  ]
+}
