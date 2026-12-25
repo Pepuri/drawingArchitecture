@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pepuri Visio"
+  short_description: "Create editable Visio diagrams for Pepuri infrastructure labs"
+  default_prompt: "Use $pepuri-visio to draw my lab topology in Visio and export Korean and English diagrams."
